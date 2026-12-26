@@ -1,6 +1,6 @@
 # Arwa
 
-Data Analyst apprentice from January 2027, based in France. M2 MSc Data Management & AI for Business, leaning data engineering: pipelines, automation, and data quality / reliability. Energy sector interest.
+Data Analyst based in France, leaning data engineering: pipelines, automation, and data quality / reliability. Energy sector interest.
 
 **Stack:** SQL · Python (Pandas) · Power BI / DAX · Excel · Docker · DVC · Git
 
@@ -12,5 +12,4 @@ Data Analyst apprentice from January 2027, based in France. M2 MSc Data Manageme
 - **Banking Risk Dashboard** — synthetic corporate banking risk monitoring, Basel III framing.
 
 ## Currently
-- Alternance: Monday-Wednesday in company, Thursday-Friday at school, full-time in company from February 2027, through September 2027.
 - How I work: clean the data before modelling it, state limitations plainly, ship reproducible tested pipelines.
